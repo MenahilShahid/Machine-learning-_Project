@@ -1,0 +1,301 @@
+# Diabetes Prediction Using Machine Learning
+
+## Overview
+
+This project develops and evaluates multiple machine learning models for predicting diabetes using health indicators from the Behavioral Risk Factor Surveillance System (BRFSS) 2015 dataset.
+
+The project follows the complete machine learning pipeline:
+
+* Data Collection
+* Data Cleaning
+* Exploratory Data Analysis (EDA)
+* Feature Engineering
+* Data Preprocessing
+* Model Training
+* Hyperparameter Tuning
+* Model Evaluation
+* Prediction on New Data
+
+The goal is to identify individuals at risk of diabetes based on demographic, lifestyle, and health-related attributes.
+
+---
+
+# Dataset Information
+
+Dataset Name:
+BRFSS 2015 Diabetes Health Indicators Dataset
+
+Target Variable:
+Diabetes_binary
+
+Target Classes:
+
+* 0 = No Diabetes
+* 1 = Diabetes
+
+Features include:
+
+* HighBP
+* HighChol
+* CholCheck
+* BMI
+* Smoker
+* Stroke
+* HeartDiseaseorAttack
+* PhysActivity
+* Fruits
+* Veggies
+* HvyAlcoholConsump
+* AnyHealthcare
+* NoDocbcCost
+* GenHlth
+* MentHlth
+* PhysHlth
+* DiffWalk
+* Sex
+* Age
+* Education
+* Income
+
+---
+
+# Project Objectives
+
+1. Analyze diabetes-related health indicators.
+2. Identify the most important features affecting diabetes.
+3. Train and compare multiple machine learning algorithms.
+4. Improve model performance using feature engineering and hyperparameter tuning.
+5. Build a reliable diabetes prediction system.
+
+---
+
+# Machine Learning Workflow
+
+## Phase 1: Data Preprocessing
+
+* Dataset Loading
+* Data Inspection
+* Duplicate Detection
+* Missing Value Analysis
+* Data Validation
+
+## Phase 2: Exploratory Data Analysis
+
+Visualizations included:
+
+* Class Distribution
+* BMI Distribution
+* Age Distribution
+* Diabetes vs Age
+* Diabetes vs BMI
+* High Blood Pressure Analysis
+* General Health Analysis
+* Correlation Heatmap
+
+## Phase 3: Feature Engineering
+
+Additional features created:
+
+### BMI Category
+
+Based on BMI values:
+
+* Underweight
+* Normal
+* Overweight
+* Obese
+
+### Total Unhealthy Days
+
+Total_Unhealthy_Days = MentHlth + PhysHlth
+
+---
+
+# Models Implemented
+
+## Baseline Model
+
+### Logistic Regression
+
+Used as the baseline classifier.
+
+---
+
+## Advanced Models
+
+### Random Forest Classifier
+
+Advantages:
+
+* Handles nonlinear relationships
+* Robust to noise
+* Provides feature importance
+
+### Linear Support Vector Machine (SVM)
+
+Advantages:
+
+* Effective on high-dimensional data
+* Strong classification performance
+
+### HistGradientBoosting Classifier
+
+Advantages:
+
+* Fast training
+* High predictive power
+* Suitable for large datasets
+
+---
+
+# Hyperparameter Optimization
+
+Optimization techniques used:
+
+## GridSearchCV
+
+Exhaustive search over predefined parameter values.
+
+## RandomizedSearchCV
+
+Random parameter search for faster optimization.
+
+---
+
+# Evaluation Metrics
+
+The following metrics are used:
+
+* Accuracy
+* Precision
+* Recall
+* F1 Score
+* ROC-AUC Score
+* Confusion Matrix
+* Cross Validation Score
+
+---
+
+# Folder Structure
+
+Diabetes-Prediction/
+
+├── Complete_Code.ipynb
+
+├── diabetes_binary_health_indicators_BRFSS2015.csv
+
+├── README.md
+
+├── requirements.txt
+
+├── plots/
+
+---
+
+# Installation Guide
+
+## Step 1: Clone Repository
+
+git clone <repository-url>
+
+cd Diabetes-Prediction
+
+---
+
+## Step 2: Create Virtual Environment
+
+Windows:
+
+python -m venv venv
+
+venv\Scripts\activate
+
+Linux / Mac:
+
+python3 -m venv venv
+
+source venv/bin/activate
+
+---
+
+## Step 3: Install Dependencies
+
+pip install -r requirements.txt
+
+---
+
+## Step 4: Launch Jupyter Notebook
+
+jupyter notebook
+
+Open:
+
+Complete_Code.ipynb
+
+---
+
+## Step 5: Run Notebook
+
+Run all notebook cells sequentially.
+
+The notebook will automatically:
+
+* Load dataset
+* Perform preprocessing
+* Generate visualizations
+* Train models
+* Tune hyperparameters
+* Evaluate results
+* Generate predictions
+
+---
+
+# Results
+
+The project compares:
+
+* Logistic Regression
+* Tuned Logistic Regression
+* Random Forest
+* Tuned Random Forest
+* Linear SVM
+* HistGradientBoosting
+
+Models are evaluated using multiple performance metrics to identify the best-performing classifier.
+
+---
+
+# Technologies Used
+
+Programming Language:
+
+* Python 3.x
+
+Libraries:
+
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Scikit-Learn
+* Jupyter Notebook
+
+---
+
+# Future Improvements
+
+* Deep Learning Models
+* XGBoost Implementation
+* Web-Based Deployment
+* Explainable AI (SHAP)
+* Real-Time Prediction System
+
+---
+
+# Authors
+
+Machine Learning Semester Project
+
+BS Software Engineering
+
+Academic Year 2026
